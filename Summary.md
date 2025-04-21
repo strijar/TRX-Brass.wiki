@@ -14,6 +14,9 @@
 * Storage: 
   - Internal eMMC
   - External SD Card
-* I/O interfaces: USB, 10/100 Ethernet
+* I/O interfaces: 
+  - USB
+  - 10/100 Ethernet
+  - User GPIO
 * Hand mic: Yaesu MH-48
 * Power supply:	External 6-24V, connector XT-60
