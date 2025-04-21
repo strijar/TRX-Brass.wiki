@@ -3,8 +3,13 @@
 * DAC: DAC904E (14 bit)
 * Main chip: Xilinx Zynq 7010/7020
 * LCD: TFT/IPS 5"
-* Bands: HF, VHF, UHF
-* Output TX power: HF 20W, VHF/UHF 10W
+* Bands: 
+  _ HF
+  _ VHF
+  _ UHF
+* Output TX power: 
+  _ HF 20W
+  _ VHF/UHF 10W
 * ATU: 7x7
 * Internal storage: eMMC
 * External storage: SD Card
