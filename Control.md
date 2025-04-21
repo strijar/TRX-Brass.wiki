@@ -41,6 +41,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 
 * Short press - select function (change via **MFK**)
 * Long press - save/delete to favorites (via carousel on **MFK**)
+* Press (4) button for next page
 
 Modes LSB, USB, AM, NFM
 
@@ -72,6 +73,8 @@ Mode Olivia
 | Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
 
 **Applications** (when pressed (5) button)
+
+* Press (5) button for next page
 
 | (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
 |------------|----------------|-------------------|---------------|--------------|------------|
