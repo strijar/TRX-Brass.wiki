@@ -23,22 +23,21 @@ The features of the "Brass" are controled by a menu system. The menu system is c
 
 ### Bottom
 
-VOL encoder functions
+*VOL* encoder functions
 
-* Short press - select function (change with Vol)
-* Long press - save/delete to favorites (via carousel on Vol)
-
-| (7) | (8) | (9) | (10) | (11) | (12) |
-|-----|-----|-----|------|------|------|
-
-MFK encoder functions
-
-* Short press - select function (change via MFK)
-* Long press - save/delete to favorites (via carousel on MFK)
+* Short press - select function (change with *VOL*)
+* Long press - save/delete to favorites (via carousel on *VOL*)
 
 | (7) | (8) | (9) | (10) | (11) | (12) |
 |-----|-----|-----|------|------|------|
 
+*MFK* encoder functions
+
+* Short press - select function (change via *MFK*)
+* Long press - save/delete to favorites (via carousel on *MFK*)
+
+| (7) | (8) | (9) | (10) | (11) | (12) |
+|-----|-----|-----|------|------|------|
 
 ## <a name="encoders">Encoders</a>
 
