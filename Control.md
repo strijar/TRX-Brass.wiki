@@ -70,7 +70,6 @@ Mode Olivia
 |------------|----------------|-------------------|---------------|--------------|------------|
 | Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Info       |
 | Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
-</details>
 
 **Applications** (when pressed (5) button)
 
@@ -79,7 +78,7 @@ Mode Olivia
 | FT8        | GPS            | Recorder          | QTH           |Callsign      | Settings   |
 | Exit       |                |                   |               |              |            |
 
-
+</details>
 
 <details>
 
