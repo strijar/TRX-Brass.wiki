@@ -11,8 +11,9 @@
   - HF 20W
   - VHF/UHF 10W
 * ATU: 7x7
-* Internal storage: eMMC
-* External storage: SD Card
+* Storage: 
+  - Internal eMMC
+  - External SD Card
 * I/O interfaces: USB, 10/100 Ethernet
 * Hand mic: Yaesu MH-48
 * Power supply:	External 6-24V, connector XT-60
