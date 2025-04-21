@@ -79,6 +79,7 @@ Mode Olivia
 | (14)   | Next band      |                |
 | (15)   | Next freq step | Prev freq step |
 | (16)   | Next mode      | Next sub-mode  |
+</details>
 
 ## <a name="encoders">Encoders</a>
 
