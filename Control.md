@@ -4,7 +4,7 @@ The features of the "Brass" are controled by a menu system. The menu system is c
 
 * the  upper rotary encoder **VOL**
 * the lower rotary encoder **MFK**
-* the 5 buttons between the two encoders 
+* the 4 buttons between the two encoders 
 * 6 buttons on the bottom of the screen 
 * 4 buttons on the right side.
 
