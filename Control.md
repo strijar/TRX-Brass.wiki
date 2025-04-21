@@ -12,10 +12,12 @@ The features of the "Brass" are controled by a menu system. The menu system is c
 
 ### <a name="buttons">Buttons</a>
 
-* (2) Power
-* (3) VOL encoder functions
-* (4) MFK encoder functions
-* (5) Applications
+| Button | Press                 | Hold   |
+|--------|-----------------------|--------|
+| (2)    | Backlight             | Power  |
+| (3)    | VOL encoder functions | Custom |
+| (4)    | MFK encoder functions | Custom |
+| (5)    | Applications          | Custom |
 
 ### <a name="encoders">Encoders</a>
 
