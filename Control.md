@@ -31,6 +31,15 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 | (7) | (8) | (9) | (10) | (11) | (12) |
 |-----|-----|-----|------|------|------|
 
+### Right
+
+| Button | Press          | Hold           |
+|--------|----------------|----------------|
+| (13)   | Prev band      |                |
+| (14)   | Next band      |                |
+| (15)   | Next freq step | Prev freq step |
+| (16)   | Next mode      | Next sub-mode  |
+
 **MFK** encoder functions
 
 * Short press - select function (change via **MFK**)
