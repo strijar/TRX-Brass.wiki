@@ -30,56 +30,56 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 
 **VOL** encoder fast settings (when pressed (3) button)
 
-* Short press - select function (change with **VOL**)
-* Long press - save/delete to favorites (via carousel on **VOL**)
+    * Short press - select function (change with **VOL**)
+    * Long press - save/delete to favorites (via carousel on **VOL**)
 
-| (7)    | (8)      | (9)       | (10)  | (11) | (12) |
-|--------|----------|-----------|-------|------|------|
-| Volume | TX Power | Freq mode | Split |      |      |
+    | (7)    | (8)      | (9)       | (10)  | (11) | (12) |
+    |--------|----------|-----------|-------|------|------|
+    | Volume | TX Power | Freq mode | Split |      |      |
 
 **MFK** encoder modulation settings (when pressed (4 button))
 
-* Short press - select function (change via **MFK**)
-* Long press - save/delete to favorites (via carousel on **MFK**)
-* Press (4) button for next page
+    * Short press - select function (change via **MFK**)
+    * Long press - save/delete to favorites (via carousel on **MFK**)
+    * Press (4) button for next page
 
-Modes LSB, USB, AM, NFM
+    Modes LSB, USB, AM, NFM
 
-| (7)        | (8)            | (9)               | (10) | (11)         | (12) |
-|------------|----------------|-------------------|------|--------------|------|
-| Filter low | Filter high    | Filter transition | AGC  |Spectrum Zoom | Msg  |
-| Denoise    | Audio settings |                   |      |              |      |
+    | (7)        | (8)            | (9)               | (10) | (11)         | (12) |
+    |------------|----------------|-------------------|------|--------------|------|
+    | Filter low | Filter high    | Filter transition | AGC  |Spectrum Zoom | Msg  |
+    | Denoise    | Audio settings |                   |      |              |      |
 
-Modes CW, CWR
+    Modes CW, CWR
 
-| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
-|------------|----------------|-------------------|---------------|--------------|------------|
-| Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Key speed  |
-| Key tone   | Key mode       | Iambic mode       | Key train     | QSK Time     | Key ratio  |
-| CW decoder | CW SNR         | CW Peak beta      | CW noise Beta |              |            |
+    | (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+    |------------|----------------|-------------------|---------------|--------------|------------|
+    | Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Key speed  |
+    | Key tone   | Key mode       | Iambic mode       | Key train     | QSK Time     | Key ratio  |
+    | CW decoder | CW SNR         | CW Peak beta      | CW noise Beta |              |            |
 
-Mode RTTY
+    Mode RTTY
 
-| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
-|------------|----------------|-------------------|---------------|--------------|------------|
-| Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Rate       |
-| Shift      | Center         | Reverse           |               |              |            |
+    | (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+    |------------|----------------|-------------------|---------------|--------------|------------|
+    | Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Rate       |
+    | Shift      | Center         | Reverse           |               |              |            |
 
-Mode Olivia
+    Mode Olivia
 
-| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
-|------------|----------------|-------------------|---------------|--------------|------------|
-| Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Info       |
-| Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
+    | (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+    |------------|----------------|-------------------|---------------|--------------|------------|
+    | Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Info       |
+    | Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
 
 **Applications** (when pressed (5) button)
 
-* Press (5) button for next page
+    * Press (5) button for next page
 
-| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
-|------------|----------------|-------------------|---------------|--------------|------------|
-| FT8        | GPS            | Recorder          | QTH           |Callsign      | Settings   |
-| Exit       |                |                   |               |              |            |
+    | (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+    |------------|----------------|-------------------|---------------|--------------|------------|
+    | FT8        | GPS            | Recorder          | QTH           |Callsign      | Settings   |
+    | Exit       |                |                   |               |              |            |
 
 </details>
 
