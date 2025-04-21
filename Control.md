@@ -13,6 +13,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 ## <a name="buttons">Buttons</a>
 
 <details>
+
 <summary>Left</summary>
 
 | Button | Press                 | Hold   |
@@ -24,6 +25,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 </details>
 
 <details>
+
 <summary>Bottom</summary>
 
 **VOL** encoder fast settings
@@ -71,6 +73,7 @@ Mode Olivia
 </details>
 
 <details>
+
 <summary>Right</summary>
 
 | Button | Press          | Hold           |
