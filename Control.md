@@ -28,8 +28,9 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 * Short press - select function (change with **VOL**)
 * Long press - save/delete to favorites (via carousel on **VOL**)
 
-| (7) | (8) | (9) | (10) | (11) | (12) |
-|-----|-----|-----|------|------|------|
+| (7)    | (8)      | (9)       | (10)  | (11) | (12) |
+|--------|----------|-----------|-------|------|------|
+| Volume | TX Power | Freq mode | Split |      |      |
 
 **MFK** encoder functions
 
