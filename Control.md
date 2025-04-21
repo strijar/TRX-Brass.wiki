@@ -4,11 +4,11 @@ The features of the "Brass" are controled by a menu system. The menu system is c
 
 ### <a name="front-controls">Front controls</a>
 
-* the upper rotary encoder **VOL**
-* the lower rotary encoder **MFK**
-* the 4 buttons between the two encoders 
-* 6 buttons on the bottom of the screen 
-* 4 buttons on the right side.
+* the upper rotary encoder **VOL** (1)
+* the lower rotary encoder **MFK** (6)
+* the 4 buttons between the two encoders (2-5)
+* 6 buttons on the bottom of the screen (7-12)
+* 4 buttons on the right side. (13-16)
 
 Both encoders (**VOL** and **MFK**) have 2 modes: **select** and **edit**. Short press on encoder is used to change mode.
 
