@@ -28,7 +28,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 
 <summary>Bottom</summary>
 
-**VOL** encoder fast settings
+**VOL** encoder fast settings (when pressed (3) button)
 
 * Short press - select function (change with **VOL**)
 * Long press - save/delete to favorites (via carousel on **VOL**)
@@ -37,7 +37,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 |--------|----------|-----------|-------|------|------|
 | Volume | TX Power | Freq mode | Split |      |      |
 
-**MFK** encoder modulation settings
+**MFK** encoder modulation settings (when pressed (4 button))
 
 * Short press - select function (change via **MFK**)
 * Long press - save/delete to favorites (via carousel on **MFK**)
@@ -71,6 +71,15 @@ Mode Olivia
 | Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Info       |
 | Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
 </details>
+
+**Applications** (when pressed (5) button)
+
+| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+|------------|----------------|-------------------|---------------|--------------|------------|
+| FT8        | GPS            | Recorder          | QTH           |Callsign      | Settings   |
+| Exit       |                |                   |               |              |            |
+
+
 
 <details>
 
