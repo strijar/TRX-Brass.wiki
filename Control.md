@@ -23,7 +23,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 
 ### Bottom
 
-**VOL** encoder functions
+**VOL** encoder fast settings
 
 * Short press - select function (change with **VOL**)
 * Long press - save/delete to favorites (via carousel on **VOL**)
@@ -32,13 +32,39 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 |--------|----------|-----------|-------|------|------|
 | Volume | TX Power | Freq mode | Split |      |      |
 
-**MFK** encoder functions
+**MFK** encoder modulation settings
 
 * Short press - select function (change via **MFK**)
 * Long press - save/delete to favorites (via carousel on **MFK**)
 
-| (7) | (8) | (9) | (10) | (11) | (12) |
-|-----|-----|-----|------|------|------|
+Modes LSB, USB, AM, NFM
+
+| (7)        | (8)            | (9)               | (10) | (11)         | (12) |
+|------------|----------------|-------------------|------|--------------|------|
+| Filter low | Filter high    | Filter transition | AGC  |Spectrum Zoom | Msg  |
+| Denoise    | Audio settings |                   |      |              |      |
+
+Modes CW, CWR
+
+| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+|------------|----------------|-------------------|---------------|--------------|------------|
+| Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Key speed  |
+| Key tone   | Key mode       | Iambic mode       | Key train     | QSK Time     | Key ratio  |
+| CW decoder | CW SNR         | CW Peak beta      | CW noise Beta |              |            |
+
+Mode RTTY
+
+| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+|------------|----------------|-------------------|---------------|--------------|------------|
+| Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Rate       |
+| Shift      | Center         | Reverse           |               |              |            |
+
+Mode Olivia
+
+| (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
+|------------|----------------|-------------------|---------------|--------------|------------|
+| Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Info       |
+| Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
 
 ### Right
 
