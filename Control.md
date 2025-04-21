@@ -12,7 +12,8 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 
 ## <a name="buttons">Buttons</a>
 
-### Left 
+<details>
+### <summary>Left</summary>
 
 | Button | Press                 | Hold   |
 |--------|-----------------------|--------|
@@ -20,6 +21,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 | (3)    | VOL encoder functions | Custom |
 | (4)    | MFK encoder functions | Custom |
 | (5)    | Applications          | Custom |
+</details>
 
 ### Bottom
 
