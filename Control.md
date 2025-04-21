@@ -1,8 +1,8 @@
-The features of the "Brass" are controled by a menu system. The menu system is control by
+The features of the "Brass" are controlled by a menu system. The menu system is control by
 
 ![Brass_pcb1](https://github.com/user-attachments/assets/8e056596-9a49-4f77-9ab8-32b35583f0b3)
 
-### <a name="front-controls">Front controls</a>
+# <a name="front-controls">Front controls</a>
 
 * the upper rotary encoder **VOL** (1)
 * the lower rotary encoder **MFK** (6)
