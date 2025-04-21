@@ -1,4 +1,10 @@
-The features of the "Brass" are controled by a menu system. The menu system is control by the  upper rotary encoder "VOL", the lower rotary encoder "MFK", the 5 buttons between the two encoders and 6 buttons on the bottom of the screen and 4 buttons on the right side.
+The features of the "Brass" are controled by a menu system. The menu system is control by:
+
+* the  upper rotary encoder "VOL"
+* the lower rotary encoder "MFK"
+* the 5 buttons between the two encoders 
+* 6 buttons on the bottom of the screen 
+* 4 buttons on the right side.
 
 Both encoders (VOL and MFK) have 2 modes: select and edit. Short press on encoder is used to change mode.
 
