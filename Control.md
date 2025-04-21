@@ -1,6 +1,6 @@
 The features of the "Brass" are controled by a menu system. The menu system is control by
 
-### [Front controls](#front-controls)
+### <a name="front-controls">Front controls]</a>
 
 * the  upper rotary encoder "VOL"
 * the lower rotary encoder "MFK"
