@@ -10,6 +10,15 @@ The features of the "Brass" are controled by a menu system. The menu system is c
 * 6 buttons on the bottom of the screen (7-12)
 * 4 buttons on the right side. (13-16)
 
+### <a name="buttons">Buttons</a>
+
+* (2) Power
+* (3) VOL functions
+* (4) MFK/Mode functions
+* (5) Applications
+
+### <a name="encoders">Encoders</a>
+
 Both encoders (**VOL** and **MFK**) have 2 modes: **select** and **edit**. Short press on encoder is used to change mode.
 
 * In the **edit** mode rotating encoder changes value of the parameter.
