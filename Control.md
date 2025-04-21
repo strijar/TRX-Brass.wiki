@@ -13,7 +13,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 ## <a name="buttons">Buttons</a>
 
 <details>
-### <summary>Left</summary>
+<summary>Left</summary>
 
 | Button | Press                 | Hold   |
 |--------|-----------------------|--------|
@@ -23,7 +23,8 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 | (5)    | Applications          | Custom |
 </details>
 
-### Bottom
+<details>
+<summary>Bottom</summary>
 
 **VOL** encoder fast settings
 
@@ -67,8 +68,10 @@ Mode Olivia
 |------------|----------------|-------------------|---------------|--------------|------------|
 | Filter low | Filter high    | Filter transition | AGC           |Spectrum Zoom | Info       |
 | Tones      | Band width     | 8/250             | 8/500         |16/500        | 32/1000    |
+</details>
 
-### Right
+<details>
+<summary>Right</summary>
 
 | Button | Press          | Hold           |
 |--------|----------------|----------------|
