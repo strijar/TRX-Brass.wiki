@@ -1,1 +1,1 @@
-# TRX "Brass" Summary 
+TRX "Brass" is open source DDC/DUC amateur radio transceiver
