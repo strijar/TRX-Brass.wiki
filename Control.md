@@ -37,7 +37,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 |--------|----------|-----------|-------|------|------|
 | Volume | TX Power | Freq mode | Split |      |      |
 
-**MFK** encoder modulation settings (when pressed (4 button))
+**MFK** encoder [modulation](https://github.com/strijar/TRX-Brass/wiki/Modulation) settings (when pressed (4 button))
 
 * Short press - select function (change via **MFK**)
 * Long press - save/delete to favorites (via carousel on **MFK**)
