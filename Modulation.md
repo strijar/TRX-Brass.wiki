@@ -1,6 +1,8 @@
 # Analog
 
-LSB, USB, AM, NFM
+## Voice LSB, USB, AM, NFM
+
+## Telegraph CW, CWR
 
 # Digital
 
