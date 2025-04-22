@@ -21,7 +21,7 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 | (2)    | Backlight             | Power  |
 | (3)    | VOL encoder functions | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
 | (4)    | MFK encoder functions | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
-| (5)    | [Applications](https://github.com/strijar/TRX-Brass/wiki/Applications)          | Custom |
+| (5)    | [Applications](https://github.com/strijar/TRX-Brass/wiki/Applications) | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
 </details>
 
 <details>
