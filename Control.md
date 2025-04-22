@@ -89,8 +89,8 @@ Mode Olivia
 
 | Button | Press          | Hold           |
 |--------|----------------|----------------|
-| (13)   | Prev band      |                |
-| (14)   | Next band      |                |
+| (13)   | Prev band      | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
+| (14)   | Next band      | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
 | (15)   | Next freq step | Prev freq step |
 | (16)   | Next mode      | Next sub-mode  |
 </details>
