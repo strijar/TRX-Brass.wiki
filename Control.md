@@ -19,8 +19,8 @@ The features of the "Brass" are controlled by a menu system. The menu system is 
 | Button | Press                 | Hold   |
 |--------|-----------------------|--------|
 | (2)    | Backlight             | Power  |
-| (3)    | VOL encoder functions | Custom |
-| (4)    | MFK encoder functions | Custom |
+| (3)    | VOL encoder functions | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
+| (4)    | MFK encoder functions | [Custom](https://github.com/strijar/TRX-Brass/wiki/Settings) |
 | (5)    | [Applications](https://github.com/strijar/TRX-Brass/wiki/Applications)          | Custom |
 </details>
 
@@ -48,7 +48,7 @@ Modes LSB, USB, AM, NFM
 | (7)        | (8)            | (9)               | (10) | (11)         | (12) |
 |------------|----------------|-------------------|------|--------------|------|
 | Filter low | Filter high    | Filter transition | AGC  |Spectrum Zoom | Msg  |
-| Denoise    | Audio settings |                   |      |              |      |
+| Denoise    | [Audio settings](https://github.com/strijar/TRX-Brass/wiki/AudioSettings) |                   |      |              |      |
 
 Modes CW, CWR
 
@@ -78,7 +78,7 @@ Mode Olivia
 
 | (7)        | (8)            | (9)               | (10)          | (11)         | (12)       |
 |------------|----------------|-------------------|---------------|--------------|------------|
-| FT8        | GPS            | Recorder          | QTH           |Callsign      | Settings   |
+| FT8        | GPS            | Recorder          | QTH           |Callsign      | [Settings](https://github.com/strijar/TRX-Brass/wiki/Settings)   |
 | Exit       |                |                   |               |              |            |
 
 </details>
