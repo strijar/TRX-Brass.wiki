@@ -1,1 +1,7 @@
-Fill me
+* [FT8](https://github.com/strijar/TRX-Brass/wiki/FT8)
+* [GPS](https://github.com/strijar/TRX-Brass/wiki/GPS)
+* [Recorder](https://github.com/strijar/TRX-Brass/wiki/Recorder)
+* [QTH](https://github.com/strijar/TRX-Brass/wiki/QTH)
+* [Callsign](https://github.com/strijar/TRX-Brass/wiki/Callsign)
+* [Settings](https://github.com/strijar/TRX-Brass/wiki/Settings)
+* [Exit](https://github.com/strijar/TRX-Brass/wiki/Exit)
