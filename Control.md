@@ -48,7 +48,7 @@ Modes LSB, USB, AM, NFM
 | (7)        | (8)            | (9)               | (10) | (11)         | (12) |
 |------------|----------------|-------------------|------|--------------|------|
 | Filter low | Filter high    | Filter transition | AGC  |Spectrum Zoom | Msg  |
-| Denoise    | [Audio settings](https://github.com/strijar/TRX-Brass/wiki/AudioSettings) |                   |      |              |      |
+| Denoise    | [Audio settings](https://github.com/strijar/TRX-Brass/wiki/Audio-Settings) |                   |      |              |      |
 
 Modes CW, CWR
 
