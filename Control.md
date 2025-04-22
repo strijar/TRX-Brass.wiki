@@ -102,7 +102,8 @@ Both encoders (**VOL** and **MFK**) have 2 modes: **select** and **edit**. Short
 * In the **edit** mode rotating encoder changes value of the parameter.
 * In the **select** mode text color on message is dimmed, rotating encoder selecting next or previous control.
 
-Что бы попасть в приложение с настройками, необходимо нажать кнопку [5] и выбрать закладку [Settings]
+Что бы попасть в приложение с настройками, необходимо нажать кнопку [5] и выбрать закладку [Settings].
+Для выхода из приложения - необходимо нажать на валкодер [1] (Vol)
 
 ![2000-01-01 00-08-56](https://github.com/user-attachments/assets/fea37208-9b97-47c4-b3b5-bef60774fb03)
 
