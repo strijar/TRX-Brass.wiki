@@ -4,4 +4,4 @@
 * [Applications](https://github.com/strijar/TRX-Brass/wiki/Applications)
   + [Settings](https://github.com/strijar/TRX-Brass/wiki/Settings)
 * [Modulation](https://github.com/strijar/TRX-Brass/wiki/Modulation)
-  + [Audio settings](https://github.com/strijar/TRX-Brass/wiki/AudioSettings)
+  + [Audio settings](https://github.com/strijar/TRX-Brass/wiki/Audio-Settings)
