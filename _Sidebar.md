@@ -5,3 +5,4 @@
   + [Settings](https://github.com/strijar/TRX-Brass/wiki/Settings)
 * [Modulation](https://github.com/strijar/TRX-Brass/wiki/Modulation)
   + [Audio settings](https://github.com/strijar/TRX-Brass/wiki/Audio-Settings)
+* [Note]
