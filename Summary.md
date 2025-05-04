@@ -4,9 +4,9 @@
 * Main chip: Xilinx Zynq 7010/7020
 * LCD: TFT/IPS 5"
 * Bands: 
-  - HF
-  - VHF
-  - UHF
+  - HF 0-62 MHz
+  - VHF 144-146 MHz
+  - UHF 430-440 MHz
 * Output TX power: 
   - HF 20W
   - VHF/UHF 10W
